@@ -181,13 +181,21 @@ Ou, sem ativar o ambiente (funciona no cmd e no PowerShell):
 
 **No PowerShell**, com o ambiente ativado: `python pdf_para_md.py`.
 
-**Atalho de duplo clique:** crie um arquivo `executar.bat` na pasta do projeto com o conteúdo abaixo. Ele não depende do PowerShell:
+**Duplo clique:** o projeto já traz o [executar.bat](executar.bat). Dois cliques nele rodam o programa com o Python do ambiente virtual, sem ativar nada e sem depender do PowerShell.
 
-```bat
-@echo off
-cd /d "%~dp0"
-".venv\Scripts\python.exe" pdf_para_md.py
-```
+### Atalho na Área de Trabalho
+
+1. Clique com o botão direito na Área de Trabalho → **Novo → Atalho**.
+2. Clique em **Procurar…**, selecione o `executar.bat` na pasta do projeto e clique em **Avançar**.
+3. Dê um nome (por exemplo, "PDF para Markdown") e clique em **Concluir**.
+
+Para **fixar na barra de tarefas** ou no menu Iniciar, faça um ajuste antes, porque o Windows não fixa arquivos `.bat` diretamente:
+
+1. Clique com o botão direito no atalho → **Propriedades**.
+2. No campo **Destino**, acrescente `cmd /c ` antes do caminho já preenchido, ficando por exemplo `cmd /c "C:\caminho\para\ocr\executar.bat"`, e clique em OK.
+3. Clique com o botão direito no atalho → **Fixar na barra de tarefas**.
+
+Na mesma janela de Propriedades, **Alterar ícone…** troca o ícone do atalho.
 
 O progresso aparece página por página; ao final, pressione Enter para fechar.
 
