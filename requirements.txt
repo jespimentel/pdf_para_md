@@ -1,0 +1,4 @@
+pymupdf==2.2
+pillow==13.0.0
+pytesseract==0.3.13
+tiktoken==0.14.0
